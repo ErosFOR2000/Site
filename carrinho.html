@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Sacola | Camiseta ESTAMPADA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Camiseta ESTAMPADA</div>
+        <nav>
+            <a href="index.html">Continuar Comprando</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="cart-container">
+            <div class="cart-items" id="lista-carrinho">
+                <h2>Minha Sacola</h2>
+                <p id="msg-vazio">Sua sacola está vazia.</p>
+                </div>
+
+            <div class="cart-summary">
+                <h2>Resumo do Pedido</h2>
+                
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal-val">R$ 0,00</span>
+                </div>
+
+                <div class="freight-options">
+                    <p>Frete:</p>
+                    <label>
+                        <input type="radio" name="frete" value="0" checked onchange="calcularTotal()">
+                        Retirar na Loja (Grátis)
+                    </label>
+                    <label>
+                        <input type="radio" name="frete" value="15" onchange="calcularTotal()">
+                        Padrão (R$ 15,00)
+                    </label>
+                    <label>
+                        <input type="radio" name="frete" value="30" onchange="calcularTotal()">
+                        Expresso (R$ 30,00)
+                    </label>
+                </div>
+
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="total-val">R$ 0,00</span>
+                </div>
+
+                <button class="btn-buy" onclick="finalizarCompra()">FINALIZAR COMPRA</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Camiseta ESTAMPADA</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

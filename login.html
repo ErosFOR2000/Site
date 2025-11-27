@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta | Camiseta ESTAMPADA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Camiseta ESTAMPADA</div>
+        <nav>
+            <a href="index.html">Início</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="auth-container">
+            <div class="auth-tabs">
+                <button id="tab-login" class="active" onclick="alternarAba('login')">ENTRAR</button>
+                <button id="tab-cadastro" onclick="alternarAba('cadastro')">CADASTRAR-SE</button>
+            </div>
+
+            <div id="form-login" class="auth-form">
+                <h2>Já sou cliente</h2>
+                <input type="email" id="login-email" placeholder="E-mail">
+                <input type="password" id="login-senha" placeholder="Senha">
+                <a href="#" class="forgot-pass">Esqueci minha senha</a>
+                <button class="btn-buy" onclick="fazerLogin()">ACESSAR CONTA</button>
+            </div>
+
+            <div id="form-cadastro" class="auth-form" style="display: none;">
+                <h2>Criar conta</h2>
+                <input type="text" id="cad-nome" placeholder="Nome Completo">
+                <input type="email" id="cad-email" placeholder="E-mail">
+                <input type="text" id="cad-cep" placeholder="CEP (somente números)" onblur="buscarEndereco()" maxlength="9">
+                <input type="text" id="cad-endereco" placeholder="Endereço será preenchido automaticamente..." readonly>
+                <input type="password" id="cad-senha" placeholder="Senha (mínimo 8 caracteres)">
+                <input type="password" id="cad-confirma" placeholder="Confirmar Senha">
+                
+                <label style="font-size: 0.9rem; display: block; margin: 10px 0;">
+                    <input type="checkbox" id="termos"> Li e aceito os termos de uso.
+                </label>
+
+                <button class="btn-buy" onclick="criarConta()">CRIAR CONTA</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Camiseta ESTAMPADA</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

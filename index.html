@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camiseta ESTAMPADA | Home</title> <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Camiseta ESTAMPADA</div>
+        
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="O que você procura?" onkeyup="pesquisarProdutos()">
+        </div>
+
+        <nav>
+    <a href="login.html">Minha Conta</a> 
+    
+    <a href="#">Favoritos</a>
+    <a href="carrinho.html" id="cart-btn">Sacola (<span id="cart-count">0</span>)</a>
+</nav>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="banner-content">
+                <h1>Seja Bem-Vindo(a)!</h1>
+                <p>As melhores estampas você encontra aqui.</p>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <h2>Destaques da Semana</h2>
+            <div id="product-grid" class="grid-container">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+    <p>&copy; 2023 Camiseta ESTAMPADA</p>
+    <div style="margin-top: 10px; font-size: 0.8rem;">
+        <a href="institucional.html" style="color: white; margin: 0 10px;">Suporte</a>
+        <a href="institucional.html" style="color: white; margin: 0 10px;">Política de Privacidade</a>
+    </div>
+</footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

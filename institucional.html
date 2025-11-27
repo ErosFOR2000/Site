@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda e Suporte | Camiseta ESTAMPADA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Camiseta ESTAMPADA</div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="carrinho.html">Sacola</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="inst-container">
+            <aside class="inst-menu">
+                <h3>Ajuda</h3>
+                <ul>
+                    <li onclick="mostrarTexto('duvidas')" class="active">Dúvidas Frequentes</li>
+                    <li onclick="mostrarTexto('trocas')">Troca e Devolução</li>
+                    <li onclick="mostrarTexto('privacidade')">Política de Privacidade</li>
+                    <li onclick="mostrarTexto('contato')">Fale Conosco</li>
+                </ul>
+            </aside>
+
+            <section class="inst-content">
+                
+                <div id="duvidas" class="text-section">
+                    <h2>Dúvidas Frequentes</h2>
+                    <p><strong>Qual o prazo de entrega?</strong><br>O prazo varia de acordo com o frete escolhido (Padrão ou Expresso).</p>
+                    <p><strong>Quais as formas de pagamento?</strong><br>Aceitamos Cartão de Crédito e PIX.</p>
+                </div>
+
+                <div id="trocas" class="text-section" style="display: none;">
+                    <h2>Troca e Devolução</h2>
+                    <p>Você tem até 7 dias corridos após o recebimento para solicitar a troca ou devolução do produto, desde que ele esteja sem uso e com a etiqueta.</p>
+                </div>
+
+                <div id="privacidade" class="text-section" style="display: none;">
+                    <h2>Política de Privacidade</h2>
+                    <p>Nós respeitamos a sua privacidade. Seus dados (nome, e-mail) são utilizados apenas para processar pedidos e não são compartilhados com terceiros.</p>
+                </div>
+
+                <div id="contato" class="text-section" style="display: none;">
+                    <h2>Fale Conosco</h2>
+                    <p>E-mail: suporte@camisetaestampada.com.br</p>
+                    <p>WhatsApp: (11) 99999-9999</p>
+                    <p>Horário de Atendimento: Seg a Sex, das 9h às 18h.</p>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Camiseta ESTAMPADA</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

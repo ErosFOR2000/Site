@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Produto | Camiseta ESTAMPADA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Camiseta ESTAMPADA</div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="carrinho.html" id="cart-btn">Sacola (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="product-detail-container">
+            
+            <div class="detail-image">
+                <img id="img-principal" src="" alt="Imagem do Produto">
+            </div>
+
+            <div class="detail-info">
+                <h1 id="nome-produto">Carregando...</h1>
+                <p id="preco-produto" class="price">R$ 0,00</p>
+                <p class="description">Descrição detalhada do produto. Camiseta 100% algodão com estampa de alta qualidade.</p>
+
+                <div class="selector">
+                    <label>Tamanho:</label>
+                    <select id="tamanho-select">
+                        <option value="">Selecione</option>
+                        <option value="P">P</option>
+                        <option value="M">M</option>
+                        <option value="G">G</option>
+                    </select>
+                </div>
+
+                <div class="selector">
+                    <label>Cor:</label>
+                    <div class="color-options">
+                        <button class="color-btn" style="background-color: black;" onclick="selecionarCor('Preta')"></button>
+                        <button class="color-btn" style="background-color: white; border: 1px solid #ccc;" onclick="selecionarCor('Branca')"></button>
+                        <button class="color-btn" style="background-color: navy;" onclick="selecionarCor('Azul')"></button>
+                    </div>
+                    <span id="cor-selecionada">Nenhuma</span>
+                </div>
+
+                <button onclick="adicionarSacola()" class="btn-buy">ADICIONAR À SACOLA</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Camiseta ESTAMPADA</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
